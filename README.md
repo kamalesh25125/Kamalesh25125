@@ -1,16 +1,97 @@
-## Hi there 👋
+# Hi, I'm Kamalesh 👋
 
-<!--
-**kamalesh25125/Kamalesh25125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech student | AI & Machine Learning | Full-Stack Development | Cloud & DevOps**
 
-Here are some ideas to get you started:
+I'm a computer science student interested in building practical software, experimenting with AI/ML, and learning how applications move from development to deployment. I enjoy working across the stack—from user-facing interfaces and APIs to data-driven features and cloud-native tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech student at **KL University**
+- 💡 Interested in **AI/ML, NLP, GenAI, full-stack development and cloud technologies**
+- 🛠️ Building projects with Python, JavaScript/TypeScript, React, Docker and Kubernetes
+- 🌱 Continuously learning through academic projects, internships and hands-on experimentation
+
+---
+
+## 🧰 Tech stack
+
+**Languages**  
+Python · JavaScript · TypeScript · HTML · CSS
+
+**AI / Data**  
+Machine Learning · Natural Language Processing · TF-IDF · Prompt Engineering · Retrieval-Augmented Generation (RAG)
+
+**Web development**  
+React · Flask · FastAPI · REST APIs
+
+**Cloud & DevOps**  
+Docker · Kubernetes · Minikube · GitHub Actions · AWS
+
+**Tools & platforms**  
+Git · GitHub · Supabase · Pinecone · Elasticsearch
+
+---
+
+## 🚀 Featured projects
+
+### [JusticeVerse AI — Legal Research and Judgment Recommendation](https://github.com/kamalesh25125/SOA-Project)
+An AI-assisted legal research project exploring hybrid document retrieval, RAG-based question answering, case analytics and precedent recommendations.
+
+**Technologies:** Python, FastAPI, LangChain, Pinecone, Elasticsearch, Docker
+
+### [AdaptIQ — Adaptive Learning and Assessment](https://github.com/kamalesh25125/KLH-CSE-2026-27-2420030156-AdaptIQ)
+A personalized learning project focused on dynamically adjusting quiz difficulty and evaluating descriptive answers using NLP concepts.
+
+**Technologies:** NLP, Docker, Kubernetes, AWS
+
+### [AI-Based Farm Credit and Crop Yield Assessment](https://github.com/kamalesh25125/DS_S7_T11_AI-Based-Farm-Credit-and-Crop-Yield-Assessment-System)
+A web platform combining crop-yield estimation with a structured farm-credit assessment workflow.
+
+**Technologies:** React, TypeScript, Supabase
+
+### [Cloud-Native Employee Attendance and Leave Management](https://github.com/kamalesh25125/CNAD--Cloud-Native-Employee-Attendance-and-Leave-Management-System-project)
+A containerized employee attendance and leave-management application with employee and manager workflows, REST endpoints and Kubernetes deployment.
+
+**Technologies:** Python, Flask, Docker, Kubernetes, Minikube, GitHub Actions
+
+### [Feral Supplements — Front-End and Back-End Project](https://github.com/kamalesh25125/Front-End-and-Back-End-dev-project-work)
+A fitness and supplement-themed web experience featuring product filtering, animated sections and responsive layouts.
+
+**Technologies:** HTML, CSS, JavaScript
+
+---
+
+## 💼 Internship experience
+
+### SkillCraft Technology — Prompt Engineering Intern
+Worked on prompt-engineering tasks involving prompt refinement, startup idea generation, task automation and persona-based AI assistants.
+
+- [Task 1 — Prompt Refinement](https://github.com/kamalesh25125/SkillCraft-Technology--Task-1)
+- [Task 2 — Startup Idea Generation](https://github.com/kamalesh25125/SkillCraft-Technology--Task-2)
+- [Task 3 — Prompt-Based Task Automation](https://github.com/kamalesh25125/SkillCraft-Technology--Task-3)
+- [Task 4 — Persona-Based AI Assistant](https://github.com/kamalesh25125/SkillCraft-Technology--Task-4)
+
+### Pinnacle Labs — Data Science Intern
+Worked on Python and NLP-oriented internship projects.
+
+- [Movie Review Sentiment Analysis](https://github.com/kamalesh25125/Pinnacle-Internship-sentiment-analysis)
+- [Python NLP Chatbot](https://github.com/kamalesh25125/Pinnacle-Internship-Chatbot-using-Python)
+
+---
+
+## 📌 What I'm working towards
+
+- Building reliable, well-documented AI and full-stack applications.
+- Improving my understanding of machine learning, NLP and generative AI.
+- Strengthening cloud-native development and deployment skills.
+- Contributing to meaningful projects and gaining industry experience.
+
+---
+
+## 🤝 Connect
+
+I'm interested in internships, collaborative projects and opportunities to learn and build.
+
+<!-- Add your LinkedIn, email and portfolio links here when ready. -->
+
+---
+
+*Thanks for visiting my profile! Feel free to explore the repositories and their documentation.*
