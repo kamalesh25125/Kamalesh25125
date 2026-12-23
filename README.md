@@ -37,10 +37,10 @@ An AI-assisted legal research project exploring hybrid document retrieval, RAG-b
 
 **Technologies:** Python, FastAPI, LangChain, Pinecone, Elasticsearch, Docker
 
-### [AdaptIQ — Adaptive Learning and Assessment](https://github.com/kamalesh25125/KLH-CSE-2026-27-2420030156-AdaptIQ)
-A personalized learning project focused on dynamically adjusting quiz difficulty and evaluating descriptive answers using NLP concepts.
+### [AdaptIQ — AI-Powered Dynamic Quiz and Personalized Learning](https://github.com/kamalesh25125/Adapt-IQ)
+An adaptive-learning project designed to use assessment history, accuracy, topic-wise performance, response patterns, and NLP-based descriptive-answer analysis to personalize future quizzes. The repository includes its abstract, design submission, project review, architecture notes, and [complete project bundle on Google Drive](https://drive.google.com/drive/folders/1E8M8Snf6AEssxJbMek05INpfnpCLSjqV?usp=sharing).
 
-**Technologies:** NLP, Docker, Kubernetes, AWS
+**Technologies:** Machine Learning, NLP, Docker, Kubernetes, AWS
 
 ### [AI-Based Farm Credit and Crop Yield Assessment](https://github.com/kamalesh25125/DS_S7_T11_AI-Based-Farm-Credit-and-Crop-Yield-Assessment-System)
 A web platform combining crop-yield estimation with a structured farm-credit assessment workflow.
