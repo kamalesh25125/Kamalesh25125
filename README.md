@@ -62,13 +62,10 @@ A fitness and supplement-themed web experience featuring product filtering, anim
 ## 💼 Internship experience
 
 ### SkillCraft Technology — Prompt Engineering Intern
-Worked on prompt-engineering tasks involving prompt refinement, startup idea generation, task automation and persona-based AI assistants.
 
-- [Task 1 — Prompt Refinement](https://github.com/kamalesh25125/SkillCraft-Technology--Task-1)
-- [Task 2 — Startup Idea Generation](https://github.com/kamalesh25125/SkillCraft-Technology--Task-2)
-- [Task 3 — Prompt-Based Task Automation](https://github.com/kamalesh25125/SkillCraft-Technology--Task-3)
-- [Task 4 — Persona-Based AI Assistant](https://github.com/kamalesh25125/SkillCraft-Technology--Task-4)
+Completed four prompt-engineering tasks covering prompt refinement, startup idea generation, task automation and persona-based AI assistants.
 
+- [View all four SkillCraft internship tasks in one repository](https://github.com/kamalesh25125/SkillCraft-Technology--Task-1)
 ### Pinnacle Labs — Data Science Intern
 Worked on Python and NLP-oriented internship projects.
 
