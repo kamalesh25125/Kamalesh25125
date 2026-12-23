@@ -32,8 +32,8 @@ Git · GitHub · Supabase · Pinecone · Elasticsearch
 
 ## 🚀 Featured projects
 
-### [JusticeVerse AI — Legal Research and Judgment Recommendation](https://github.com/kamalesh25125/SOA-Project)
-An AI-assisted legal research project exploring hybrid document retrieval, RAG-based question answering, case analytics and precedent recommendations.
+### [JusticeVerse AI — Hybrid RAG for Legal Research & Precedent Recommendation](https://github.com/kamalesh25125/JusticeVerse-AI)
+An AI-assisted legal research ecosystem combining semantic and keyword/metadata retrieval with RAG, case analytics, and precedent discovery. Includes a dedicated [research paper](https://github.com/kamalesh25125/JusticeVerse-AI/blob/main/Team_21_JusticeVerse_AI_Research_paper_Updated.pdf), architecture documentation, project presentation, and supporting materials.
 
 **Technologies:** Python, FastAPI, LangChain, Pinecone, Elasticsearch, Docker
 
