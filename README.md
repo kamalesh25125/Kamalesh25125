@@ -52,10 +52,10 @@ A containerized employee attendance and leave-management application with employ
 
 **Technologies:** Python, Flask, Docker, Kubernetes, Minikube, GitHub Actions
 
-### [Feral Supplements — Front-End and Back-End Project](https://github.com/kamalesh25125/Front-End-and-Back-End-dev-project-work)
-A fitness and supplement-themed web experience featuring product filtering, animated sections and responsive layouts.
+### [Feral Supplements — Fitness E-commerce & Personal Training Frontend](https://github.com/kamalesh25125/Front-End-and-Back-End-dev-project-work)
+A bodybuilding-inspired supplement storefront concept with animated entry screen, category-based product filtering, review interaction, and a guided personal-training and nutrition pricing flow. This repository currently demonstrates front-end functionality; it does not contain a connected backend.
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML5, CSS3, Vanilla JavaScript
 
 ---
 
@@ -66,7 +66,9 @@ A fitness and supplement-themed web experience featuring product filtering, anim
 Completed four prompt-engineering tasks covering prompt refinement, startup idea generation, task automation and persona-based AI assistants.
 
 - [View all four SkillCraft internship tasks in one repository](https://github.com/kamalesh25125/SkillCraft-Technology--Task-1)
+
 ### Pinnacle Labs — Data Science Intern
+
 Worked on Python and NLP-oriented internship projects.
 
 - [Movie Review Sentiment Analysis](https://github.com/kamalesh25125/Pinnacle-Internship-sentiment-analysis)
